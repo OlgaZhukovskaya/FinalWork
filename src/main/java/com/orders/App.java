@@ -6,7 +6,7 @@ import java.io.InputStream;
 import java.io.IOException;
 import org.flywaydb.core.Flyway;
 
-public class App {
+public class App { 
     private Connection connection;
     private Properties props;
 
